@@ -78,60 +78,9 @@ Before you begin, ensure you have the following installed:
 - **npm** or **yarn** package manager
 - **OpenAI API Key** (get one at [platform.openai.com](https://platform.openai.com/api-keys))
 
-## ⚡ Quick Start
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/madhumitha27V/AI-BUG-TRACKER---SMART-DEBUG-ASSISTANT-.git
-cd AI-BUG-TRACKER---SMART-DEBUG-ASSISTANT-
-```
 
-### 2. Backend Setup
-```bash
-# Navigate to backend directory
-cd backend
-
-# Install dependencies
-npm install
-
-# Copy environment template
-cp .env.example .env
-
-# Edit .env file with your settings
-# At minimum, add your OpenAI API key:
-# OPENAI_API_KEY=your_openai_api_key_here
-```
-
-### 3. Frontend Setup
-```bash
-# Navigate to frontend directory (from project root)
-cd frontend
-
-# Install dependencies
-npm install
-```
-
-### 4. Initialize Database
-```bash
-# From backend directory
-npm run init-db
-```
-
-### 5. Start the Application
-
-**Terminal 1 - Backend:**
-```bash
-cd backend
-npm run dev
-```
-
-**Terminal 2 - Frontend:**
-```bash
-cd frontend
-npm run dev
-```
-
-### 6. Access the Application
+### Access the Application
 - **Frontend**: http://localhost:3000
 - **Backend API**: http://localhost:5000
 - **Health Check**: http://localhost:5000/api/health
@@ -302,25 +251,5 @@ npm run build      # Build for production
 npm run preview    # Preview production build
 ```
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **OpenAI** for providing the GPT-4 API
-- **React Team** for the excellent frontend framework
-- **Express.js** for the robust backend framework
-- **Tailwind CSS** for the utility-first styling approach
-
----
-
-**Built with ❤️ for developers who need intelligent log analysis**
