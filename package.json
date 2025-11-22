@@ -1,0 +1,41 @@
+{
+  "name": "intelligent-log-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered error log analysis and debugging assistant",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "init-db": "cd backend && npm run init-db",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "log-analysis",
+    "ai",
+    "error-detection",
+    "debugging",
+    "react",
+    "nodejs",
+    "openai",
+    "gpt-4"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/intelligent-log-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/intelligent-log-analyzer/issues"
+  },
+  "homepage": "https://github.com/yourusername/intelligent-log-analyzer#readme"
+}

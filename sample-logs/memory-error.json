@@ -1,0 +1,46 @@
+{
+  "timestamp": "2024-01-15T09:15:22.456Z",
+  "level": "ERROR",
+  "service": "payment-processor",
+  "traceId": "abc123def456",
+  "userId": "user_789123",
+  "error": {
+    "type": "OutOfMemoryError",
+    "message": "Java heap space exceeded",
+    "stack": [
+      "java.lang.OutOfMemoryError: Java heap space",
+      "at com.company.payment.processor.TransactionHandler.processLargeBatch(TransactionHandler.java:145)",
+      "at com.company.payment.processor.BatchProcessor.run(BatchProcessor.java:78)",
+      "at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)",
+      "at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)",
+      "at java.lang.Thread.run(Thread.java:748)"
+    ]
+  },
+  "context": {
+    "batchSize": 50000,
+    "heapUsage": "98.7%",
+    "maxHeapSize": "2GB",
+    "availableMemory": "26MB",
+    "transactionsProcessed": 47823,
+    "estimatedTimeRemaining": "45 minutes"
+  },
+  "metadata": {
+    "server": "payment-srv-03",
+    "environment": "production",
+    "region": "us-east-1",
+    "version": "2.4.1",
+    "jvmFlags": "-Xmx2g -Xms1g -XX:+UseG1GC"
+  },
+  "relatedEvents": [
+    {
+      "timestamp": "2024-01-15T09:10:15.123Z",
+      "level": "WARN",
+      "message": "High memory usage detected: 85%"
+    },
+    {
+      "timestamp": "2024-01-15T09:12:45.789Z",
+      "level": "WARN", 
+      "message": "Memory usage critical: 95%"
+    }
+  ]
+}
