@@ -1,4 +1,4 @@
-# Intelligent Log Analyzer
+# AI Bug Tracker - Smart Debug Assistant
 
 A sophisticated web application that uses AI to analyze error logs, providing intelligent insights, root cause analysis, and actionable solutions. Built with React.js frontend and Node.js backend, featuring advanced security measures, duplicate detection, and smart caching.
 
@@ -82,8 +82,8 @@ Before you begin, ensure you have the following installed:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/intelligent-log-analyzer.git
-cd intelligent-log-analyzer
+git clone https://github.com/madhumitha27V/AI-BUG-TRACKER---SMART-DEBUG-ASSISTANT-.git
+cd AI-BUG-TRACKER---SMART-DEBUG-ASSISTANT-
 ```
 
 ### 2. Backend Setup
@@ -302,103 +302,6 @@ npm run build      # Build for production
 npm run preview    # Preview production build
 ```
 
-### Code Organization
-
-**Backend Structure:**
-- `controllers/` - Request handlers and route logic
-- `services/` - Business logic and core functionality
-- `utils/` - Helper functions and utilities
-- `models/` - Database interaction layer
-
-**Frontend Structure:**
-- `components/` - Reusable UI components
-- `pages/` - Application pages/views
-- `services/` - API communication
-- `utils/` - Helper functions and utilities
-
-## 🚀 Production Deployment
-
-### Build for Production
-```bash
-# Backend
-cd backend
-npm install --production
-
-# Frontend
-cd frontend
-npm run build
-```
-
-### Environment Setup
-1. Set `NODE_ENV=production`
-2. Configure proper CORS origins
-3. Set up reverse proxy (nginx recommended)
-4. Use process manager (PM2 recommended)
-5. Set up SSL certificates
-6. Configure file upload limits
-
-### Docker Deployment (Optional)
-```dockerfile
-# Example Dockerfile for backend
-FROM node:18-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm ci --only=production
-COPY . .
-EXPOSE 5000
-CMD ["npm", "start"]
-```
-
-## 🧪 Testing
-
-### Manual Testing Checklist
-- [ ] File upload with valid log files
-- [ ] File validation with invalid types/sizes
-- [ ] Duplicate detection functionality
-- [ ] AI analysis completion
-- [ ] Sensitive data redaction
-- [ ] Dashboard statistics loading
-- [ ] Search and filter functionality
-- [ ] Export functionality
-- [ ] Mobile responsiveness
-
-### Sample Log Files
-Create test log files with various formats:
-```
-ERROR 2024-01-15 10:30:45 [DatabaseConnection] Failed to connect to database
-WARN 2024-01-15 10:30:46 [Authentication] Invalid API key: sk-1234567890abcdef
-INFO 2024-01-15 10:30:47 [Server] Server started on port 3000
-```
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-**1. "Backend Server Unavailable"**
-- Ensure backend server is running on port 5000
-- Check if OpenAI API key is configured
-- Verify database initialization completed
-
-**2. "Upload Failed"**
-- Check file size (max 5MB)
-- Verify file type (.log, .txt, .json)
-- Ensure sufficient disk space
-
-**3. "AI Analysis Failed"**
-- Verify OpenAI API key is valid
-- Check API quota/billing
-- Ensure network connectivity
-
-**4. Database Errors**
-- Run `npm run init-db` to recreate tables
-- Check file permissions on database directory
-- Verify SQLite is installed
-
-### Logging
-- Backend logs are output to console
-- Check browser console for frontend errors
-- Monitor network requests in browser DevTools
-
 ## 🤝 Contributing
 
 1. Fork the repository
@@ -406,12 +309,6 @@ INFO 2024-01-15 10:30:47 [Server] Server started on port 3000
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
-### Development Guidelines
-- Follow ESLint configuration
-- Write meaningful commit messages
-- Add comments for complex logic
-- Test thoroughly before submitting
 
 ## 📄 License
 
@@ -423,24 +320,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - **React Team** for the excellent frontend framework
 - **Express.js** for the robust backend framework
 - **Tailwind CSS** for the utility-first styling approach
-
-## 📞 Support
-
-For support and questions:
-- Create an issue in the GitHub repository
-- Check existing issues for solutions
-- Review the troubleshooting section above
-
-## 🎯 Future Enhancements
-
-- [ ] Real-time log streaming
-- [ ] Advanced analytics and reporting
-- [ ] Multi-user support with authentication
-- [ ] Integration with external logging systems
-- [ ] Custom AI model training
-- [ ] Automated alerting system
-- [ ] Log pattern recognition
-- [ ] API integrations (Slack, Teams, etc.)
 
 ---
 
